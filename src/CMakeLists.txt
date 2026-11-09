@@ -60,3 +60,7 @@ install( EXPORT SLATECTargets
          FILE SLATECTargets.cmake
          NAMESPACE SLATEC::
          DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/SLATEC)
+
+configure_file( ${CMAKE_SOURCE_DIR}/slatec.pc.in "${CMAKE_CURRENT_BINARY_DIR}/slatec.pc" @ONLY )
+install( FILES "${CMAKE_CURRENT_BINARY_DIR}/slatec.pc"
+         DESTINATION ${CMAKE_INSTALL_LIBDIR}/pkgconfig )
