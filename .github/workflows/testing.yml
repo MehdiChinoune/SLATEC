@@ -42,7 +42,7 @@ jobs:
         compiler: [gnu-15, gnu-16, intel, nvidia]
         build_type: [Debug, Release] #, Fast]
     env:
-      PFUNIT_VER: "4.22.0"
+      PFUNIT_VER: "4.23.0"
 
     steps:
       - name: Get Processor Info
