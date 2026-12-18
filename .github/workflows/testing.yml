@@ -54,8 +54,7 @@ jobs:
       - name: Install the compiler
         run: |
           if [[ ${{ matrix.compiler }} == gnu-* ]]; then
-            sudo add-apt-repository ppa:misterc/gcc-snapshot-latest-lts
-            #sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+            sudo add-apt-repository ppa:ubuntu-toolchain-r/ppa
             sudo apt update
             _COMPILER=${{ matrix.compiler }}
             _COMPILER_VER=${_COMPILER/gnu-/}
