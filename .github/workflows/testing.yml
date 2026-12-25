@@ -103,7 +103,7 @@ jobs:
           wget https://github.com/Goddard-Fortran-Ecosystem/pFUnit/releases/download/v${{ env.PFUNIT_VER }}/pFUnit-v${{ env.PFUNIT_VER }}.tar
           tar -xf pFUnit-v${{ env.PFUNIT_VER }}.tar
           if [[ ${{ matrix.compiler }} == intel ]]; then
-            export FFLAGS="-standard-semantics"
+            export FFLAGS="-standard-semantics -assume nostd_mod_proc_name"
           elif [[  ${{ matrix.compiler }} == nvidia ]]; then
             export FFLAGS=" -Mstandard"
           fi
